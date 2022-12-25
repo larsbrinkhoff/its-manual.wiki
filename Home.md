@@ -16,6 +16,6 @@
 - [[Assembler programming with MIDAS]]
 - [[Programming the PDP-6]]
 - [[Playing music]]
-- [[Games on and off ITS]]
+- [[Games]]
 - [[ARDS terminals]]
 - [[Updating ITS' host table]]
