@@ -1,6 +1,7 @@
 - [[Intro blurb]]
 
 - [[ITS Survival Guide]], basic DDT commands.
+- [[TECO basics]].
 - [[Adding a new ITS user]]
 - [[Emulators for running ITS]], and some of its peripherals.
 - [[ITS machines throughout history]]
