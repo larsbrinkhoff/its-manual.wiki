@@ -14,12 +14,12 @@ ITS can run on the following PDP-10 emulators:
 Emulators that can be used with ITS:
 
 - Angelo Papenhoff's PDP-6 simulator.can attach to KA10.
-- Angelo's TV-11 is a PDP-11 emulator with Knight TV support.  See [[its_managing_tv11]].
+- Angelo's TV-11 is a PDP-11 emulator with Knight TV support.  See [[Managing the TV-11]].
 - Angelo's tvcon emulates a Knight TV console.
 - Lars Brinkhoff's CRT simulator can display a 340 or color scope.
 - Lars Brinkhoff's General Turtle 2500 emulator in SIMH.
 - Angelo's Datapoint 3300 and VT52 terminal emulators.
 - Rene Richarz' Tektronix 4010 emulator.
-- SIMH PDP-11 can emulate a GT40.  See [[its_using_gt40]].
-- Josh Dersch's sImlac for Imlac PDS-1 and PDS-4 emulation.  See [[its_imlac]].
+- SIMH PDP-11 can emulate a GT40.  See [[Using the GT40]].
+- Josh Dersch's sImlac for Imlac PDS-1 and PDS-4 emulation.  See [[Imlac computers]].
 - Lars Brinkhoff's SIMH Imlac for Imlac PDS-1.
