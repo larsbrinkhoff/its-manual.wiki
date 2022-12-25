@@ -10,7 +10,7 @@ There are also versions for Imlac, GT40, and Knight TV.
 
 ### Dazzle Dart
 
-This is a four-player game where teams of two play against each other.  A beam of light can be fired and must reflect off a surface to land in the goal to score a point.  The original ran on the [[The Logo programming language|Logo]].  The PDP-6 version is <kbd>.;@ DAZDRT</kbd>, and a timesharing version is <kbd>:GAMES;DAZDRT</kbd>.
+This is a four-player game where teams of two play against each other.  A beam of light can be fired and must reflect off a surface to land in the goal to score a point.  The original ran on the [[Logo PDP-11/45|The Logo programming language]].  The PDP-6 version is <kbd>.;@ DAZDRT</kbd>, and a timesharing version is <kbd>:GAMES;DAZDRT</kbd>.
 
 ### Adventure
 
