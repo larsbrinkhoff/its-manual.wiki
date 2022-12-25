@@ -1,4 +1,4 @@
-- (ITS Survival Guide)[ITS survival_guide], basic DDT commands.
+- [ITS Survival Guide](ITS survival_guide), basic DDT commands.
 - (Adding a new ITS user)[Adding a new user]
 - (Emulators for running ITS)[Emulators], and some of its peripherals.
 - (ITS machines throughout history)[ITS machines]
