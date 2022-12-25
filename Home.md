@@ -8,6 +8,7 @@
 - [[How to start and stop ITS]]
 - [[How to use ITS com links]]
 - [[Debugging with DDT]]
+- [[Networking]]
 - [[PDP-11 minicomputers]]
 - [[Managing the TV-11]]
 - [[Using the GT40]] as a Datapoint emulator or gaming machine
