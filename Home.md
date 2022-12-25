@@ -6,15 +6,20 @@
 - [[Emulators for running ITS]], and some of its peripherals.
 - [[ITS machines throughout history]]
 - [[How to start and stop ITS]]
+- [[How to use ITS com links]]
+- [[Debugging with DDT]]
 - [[PDP-11 minicomputers]]
 - [[Managing the TV-11]]
 - [[Using the GT40]] as a Datapoint emulator or gaming machine
 - [[Imlac computers]]
+- [[IMEDIT basics]]
 - [[Maclisp]]
+- [[Maclisp hello world]]
 - [[PDP-6 LISP]]
 - [[The Logo programming language]], as hosted by ITS
 - [[ITS operator's console]]
 - [[Assembler programming with MIDAS]]
+- [[Muddle]]
 - [[Programming the PDP-6]]
 - [[Playing music]]
 - [[Games]]
