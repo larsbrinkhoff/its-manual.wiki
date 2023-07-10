@@ -11,3 +11,6 @@ There is some other GT40 software.  To run something else, restart the GT40 (emu
 - Lunar Lander: <kbd>GT40;GTLEM BIN</kbd>
 - Spacewar: <kbd>GT40;SW BIN</kbd>
 - CONS console: <kbd>CONS;CCONS BIN</kbd>
+
+
+The robotics lab also had a GT40, attached to T40.  Most of its software has been lost, but there is a Spacewar game that can be run: https://github.com/pdp11/mit-gt40-spacewar
