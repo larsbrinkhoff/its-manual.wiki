@@ -9,7 +9,14 @@ Except on KL10, starting ITS goes like this:
 - To start ITS running, type <kbd>$G</kbd>.
 - The Salvager will check the disks and then `ITS IN OPERATION` is printed.
 
-On the KL10, there is no DSKDMP.  DDT is used to load a core image and start.
+On the KL10, there is no DSKDMP.  DDT is used to load a core image and start:
+- Start non-timesharing DDT.
+  - On a real machine this is done with the PDP-11 front end, but on an emulator it's done automatically for you.
+- Select an ITS core image.  Conventionally it should be `@ ITS`.  Type <kbd>^F</kbd> to see a file listing.
+- To load ITS, type <kbd>$L</kbd>, the file name, and enter.  If the first file name is `@` that can be omitted.
+- You are still in DDT.  Here's a chance to debug ITS, set breakpoints, etc.
+- To start ITS running, type <kbd>$G</kbd>.
+- The Salvager will check the disks and then `ITS IN OPERATION` is printed.
 
 Stopping ITS goes like this:
 - Log in and run LOCK.
