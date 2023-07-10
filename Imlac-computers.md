@@ -13,8 +13,10 @@ Software development tools for the Imlac consist of the regular MIDAS assembler,
 ### Emulation
 Josh Dersch has written an Imlac PDS-1 emulator, which can attach to a PDP-10 emulator serial line.  ITS as built from the GitHub repository has T50 configured with the "OIMLAC" terminal type, i.e. Imlac running SSV.  The PDP-10 emulator has TCP port 10016 connected to T50.  The Imlac emulator can be conveniently started and connected to ITS by typing <kbd>./start imlac</kbd>.
 
+Lars Brinkhoff has written another Imlac PDS-1 emulator which is part of the SIMH suite.  It can be started with <kbd>./start simh_imlac</kbd>.
+
 ### Terminal types
 The TCTYP program used to have a terminal type called IMLAC for Imlacs running SSV.  When SSV fell out of favor, the IMLAC terminal type was changed to refer to SST instead.  The old SSV type has been added back under the name OIMLAC.  If the terminal type is wrong, output will look garbled; just run TCTYP to set the correct type.
 
 ### Graphics files
-SSV can display [[ARDS terminals|ARDS]] graphics.  To view files in the `-PICS-` directory, run the IMPRINT program and pass a file name on the command line.
+SSV can display [[ARDS terminals|ARDS]] graphics.  To view files in the `-PICS-` directory, run the IMPRINT program and pass a file name on the command line.  Some files are too large for the Imlac memory buffer to handle and may crash the Imlac software.
