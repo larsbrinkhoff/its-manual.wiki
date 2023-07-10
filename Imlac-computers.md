@@ -19,4 +19,4 @@ Lars Brinkhoff has written another Imlac PDS-1 emulator which is part of the SIM
 The TCTYP program used to have a terminal type called IMLAC for Imlacs running SSV.  When SSV fell out of favor, the IMLAC terminal type was changed to refer to SST instead.  The old SSV type has been added back under the name OIMLAC.  If the terminal type is wrong, output will look garbled; just run TCTYP to set the correct type.
 
 ### Graphics files
-SSV can display [[ARDS terminals|ARDS]] graphics.  To view files in the `-PICS-` directory, run the IMPRINT program and pass a file name on the command line.  Some files are too large for the Imlac memory buffer to handle and may crash the Imlac software.
+SSV can display [[ARDS|ARDS terminals]] graphics.  To view files in the `-PICS-` directory, run the IMPRINT program and pass a file name on the command line.  Some files are too large for the Imlac memory buffer to handle and may crash the Imlac software.
