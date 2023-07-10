@@ -1,5 +1,6 @@
 - [[Intro blurb]]
-
+- "[[ITS for Lusers]]" cover page mockup
+- [[Major attractions]] that draw people to ITS
 - [[ITS Survival Guide]], basic DDT commands.
 - [[TECO basics]].
 - [[Adding a new ITS user]]
