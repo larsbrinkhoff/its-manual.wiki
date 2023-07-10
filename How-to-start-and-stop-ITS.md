@@ -4,7 +4,7 @@ Except on KL10, starting ITS goes like this:
   - On a KS10, use the <kbd>BT</kbd> console command to boot off disk into DSKDMP.
 - DSKDMP will announce itself eponymously.
 - Select an ITS core image.  Conventionally it should be `@ ITS`.  Type <kbd>F$</kbd> to see a file listing.
-- To load and run ITS, type the file name and enter.  If the first file name is @ that can be omitted.
+- To load and run ITS, type the file name and enter.  If the first file name is `@` that can be omitted.
 - First DDT is entered.  Here's a chance to debug ITS, set breakpoints, etc.
 - To start ITS running, type <kbd>$G</kbd>.
 - The Salvager will check the disks and then `ITS IN OPERATION` is printed.
@@ -13,7 +13,7 @@ On the KL10, there is no DSKDMP.  DDT is used to load a core image and start.
 
 Stopping ITS goes like this:
 - Log in and run LOCK.
-- Type <kbd>5DOWN</kbd> to have ITS shut down in 5 minutes.  This is the minimum.
+- Type <kbd>5DOWN</kbd>, without Enter, to have ITS shut down in 5 minutes.  This is the minimum.
 - Type <kbd>Y</kbd> to confirm.
 - Type a message terminated by a <kbd>^C</kbd>.
 - Type <kbd>Q</kbd> to exit LOCK.
@@ -24,7 +24,7 @@ Stopping ITS goes like this:
 A transcript of starting ITS, logging in, and stopping.  It has been edited for brevity.
 
 ```
- DSKDMP''
+ DSKDMP
 its
 $G
 SALVAGER.317
