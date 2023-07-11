@@ -3,7 +3,7 @@
 - [[Major attractions]] that draw people to ITS
 - [[ITS on the PiDP-10]] (generic tutorial + PiDP-10 specifics)
   - [[The ITS file system]]
-  - [[More processing]]
+  - [[Terminal handling]]
   - [[HACTRN basics]]
   - [[Getting help and finding information]]
   - [[Text editors]]
