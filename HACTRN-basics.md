@@ -8,6 +8,8 @@ Some important HACTRN commands are:
 
 | DDT command | Colon command | Meaning
 | --- | --- | ---
+| | <kbd>:HELP</kbd> | Brief help.
+| | <kbd>:?</kbd> | List all colon commands.
 | <kbd>^F</kbd> | <kbd>:LISTF</kbd> | List files in current directory.
 | *foo*<kbd>^F</kbd> | <kbd>:LISTF</kbd> *foo* | List files in the *foo* directory.
 | *foo*<kbd>$$^S</kbd> | <kbd>:CWD</kbd> *foo* | Change current directory to *foo*.
