@@ -15,14 +15,16 @@
 - [[PDP-11 minicomputers]]
   - [[Managing the TV-11]]
   - [[Using the GT40]] as a Datapoint emulator or gaming machine
+  - [[Small ITS|SITS]]
 - [[Imlac computers]]
 - [[IMEDIT basics]]
 - [[Maclisp]]
   - [[Maclisp hello world]]
   - [[PDP-6 LISP]]
 - [[Macsyma]]
+- [[The CLU] programming language|CLU]
 - [[The Logo programming language]], as hosted by ITS
-- [[Small ITS|SITS]]
+  - [[Minsky's 2500 machine|2500]]
 - [[ITS operator's console]]
 - [[Assembler programming with MIDAS]]
 - [[Muddle]]
