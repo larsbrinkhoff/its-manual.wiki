@@ -6,6 +6,7 @@
   - [[More processing]]
   - [[HACTRN basics]]
   - [[Getting help and finding information]]
+  - [[Text editors]]
   - [[ITS operator's console]]
 - [[ITS Survival Guide]], basic DDT commands.
 - [[TECO basics]].
