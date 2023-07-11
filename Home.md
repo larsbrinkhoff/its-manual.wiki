@@ -22,7 +22,7 @@
   - [[Maclisp hello world]]
   - [[PDP-6 LISP]]
 - [[Macsyma]]
-- [[The CLU] programming language|CLU]
+- [[The CLU programming language|CLU]
 - [[The Logo programming language]], as hosted by ITS
   - [[Minsky's 2500 machine|2500]]
 - [[ITS operator's console]]
