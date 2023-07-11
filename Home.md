@@ -1,7 +1,8 @@
 - [[Intro blurb]]
 - "[[ITS for Lusers]]" cover page mockup
 - [[Major attractions]] that draw people to ITS
-- [[ITS on the PiDP-10]]
+- [[ITS on the PiDP-10]] (generic tutorial + PiDP-10 specifics)
+  - [[The ITS file system]]
   - [[HACTRN basics]]
   - [[ITS operator's console]]
 - [[ITS Survival Guide]], basic DDT commands.
