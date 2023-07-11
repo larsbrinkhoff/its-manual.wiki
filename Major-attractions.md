@@ -11,7 +11,7 @@ robot simulation, written in Maclisp.
 
 **Lisp machines** &mdash; were bootstrapped from ITS and Maclisp.
 
-**C compiler** &mdash; written by Alan Snyder; possibly the first
+**C compiler** with 1973 syntax &mdash; written by Alan Snyder; possibly the first
 created outside Bell Labs.
 
 **Macsyma** &mdash; symbolic manipulation program that was written in
