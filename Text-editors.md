@@ -1,0 +1,18 @@
+Many activities in ITS involve editing text files.  Traditionally, the primary editor was TECO.  TECO added more and more features during the mid-1970s.  Eventually it was powerful enough to build EMACS on top, and it quickly became everyone's favorite editor.  If you already know GNU Emacs or one of its clones, you're in luck: the ITS version is quite close.  If not, you have a choice between learning EMACS or go the traditional route with TECO.  There are also a few less popular editors not covered here; in partular Rmode was popular in the Dynamic Modeling group and brought along to Infocom!
+
+### CREATE
+
+The easiest way to make a new text file, is to use the DDT <kbd>:CREATE</kbd> command with a file name on the command line.  You can then enter text verbatim, ending the file with a <kbd>^C</kbd>
+
+### TECO
+
+TECO is based on a page-at-a-time model.  This stems from its early days as a paper tape editor: the user would load ("yank") one page of text from the paper tape reader, make necessary edits, and write the finished page on the paper tape punch.  True to its roots, there is no way to back up a page.  For the same reason, TECO have a separate idea about where the input is from, and where the output is going; the user has to explicitly specify both.
+
+A typical session will look like this:
+1. Start TECO.
+2. Specify input and output files.
+3. Load a page, edit, punch.
+4. Go back to step 3 as long as more pages need editing.
+5. Finish output and exit TECO.
+
+### EMACS
