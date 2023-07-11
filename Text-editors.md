@@ -37,6 +37,6 @@ Basic editing commands:
 
 ### ^R Mode
 
-If you type <kbd>^R</kbd> to TECO, you enter the real-time editing mode.  This is an in-between traditional TECO and EMACS.  Normal characters will be inserted and displayed immediately.  The cursor movements are the same as in EMACS: <kbd>^F</kbd>, <kbd>^B</kbd>, <kbd>^N</kbd>, and <kbd>^P</kbd> move forward, back, previous, and next; <kbd>^A</kbd> and <kbd>^E</kbd> goes to the start and end of line.  And deleting with <kbd>^D</kbd>, <kbd>Delete</kbd>, and <kbd>^K</kbd> do familiar things.  You need to exit ^R Mode with <kbd>Altmode</kbd> to do things than plain editing.
+If you type <kbd>^R</kbd> to TECO, you enter the real-time editing mode.  This is an in-between traditional TECO and EMACS.  Normal characters will be inserted and displayed immediately.  The cursor movements are the same as in EMACS: <kbd>^F</kbd>, <kbd>^B</kbd>, <kbd>^N</kbd>, and <kbd>^P</kbd> move forward, back, previous, and next; <kbd>^A</kbd> and <kbd>^E</kbd> goes to the start and end of line.  And deleting with <kbd>^D</kbd>, <kbd>Delete</kbd>, and <kbd>^K</kbd> do familiar things.  You need to exit ^R Mode with <kbd>Altmode</kbd> to do things other than plain editing.
 
 ### EMACS
