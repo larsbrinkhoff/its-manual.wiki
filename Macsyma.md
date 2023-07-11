@@ -1,0 +1,1 @@
+The [[Maclisp]] application Macsyma was so important to the research community a consortium was formed to buy a KL10 to offer it as a service on the [[Arpanet]]. When the aging PDP-10 hardware was falling behind, new Maclisp-compatible implementations were written and Macsyma was brought up on those.
