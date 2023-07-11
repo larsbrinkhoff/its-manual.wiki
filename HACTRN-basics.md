@@ -4,6 +4,8 @@ Many HACTRN commands come in two versions: a colon command and a DDT command.  C
 
 A running programs is called a *job*.  DDT can manage up to eight jobs.  Each job may in turn have subjobs.  You can usually suspend the current job by typing <kbd>^Z</kbd>, but it will remain waiting in the background.
 
+HACTRN remembers the last file name you typed to it; this is called file name defaults.  When you type a file name, missing components will be filled in from the defaults, and then defaults are updated.
+
 Some important HACTRN commands are:
 
 | DDT command | Colon command | Meaning
