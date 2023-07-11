@@ -20,6 +20,21 @@ A typical session will look like this:
 5. Go back to step 4 as long as more pages need editing.
 6. Close the output file with <kbd>EE</kbd>*file*<kbd>$</kbd> and exit TECO.
 
+Basic editing commands:
+
+| Command | Function
+| --- | ---
+| *n* <kbd>R</kbd> | Move cursor left.
+| *n*<kbd>C</kbd> | Move cursor right.
+| <kbd>0L</kbd> | Beginning of line.
+| <kbd>:L</kbd> | End of line.
+| *n*<kbd>L</kbd> | Beginning of *n*th line from the current position.
+| <kbd>I</kbd>*text*<kbd>$</kbd> | Insert *text*.
+| *n* <kbd>D</kbd> | Delete *n* characters to the right.
+| -*n* <kbd>D</kbd> | Delete *n* characters to the left.
+| <kbd>K</kbd> | Delete to end of line.
+| <kbd>S</kbd>*text*<kbd>$</kbd> | Search for *text*.
+
 ### ^R Mode
 
 If you type <kbd>^R</kbd> to TECO, you enter the real-time editing mode.  This is an in-between traditional TECO and EMACS.  Normal characters will be inserted and displayed immediately.  The cursor movements are the same as in EMACS: <kbd>^F</kbd>, <kbd>^B</kbd>, <kbd>^N</kbd>, and <kbd>^P</kbd> move forward, back, previous, and next.  And deleting with <kbd>^D</kbd>, <kbd>Delete</kbd>, and <kbd>^K</kdb> do familiar things.  You need to exit ^R Mode with <kbd>Altmode</kbd> to do things than plain editing.
