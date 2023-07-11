@@ -1,6 +1,6 @@
 # ITS on the PiDP-10
 
-The PDP-10 is a large computer.  It was usually shared between many users, with lots of peripherals attached.  Thus, understanding and operating a complete system can be daunting; more so than a typical minicomputer.
+The PDP-10 is a large computer.  It was usually shared between many users, with lots of peripherals attached.  Thus, understanding and operating a complete system can be daunting; more so than a typical minicomputer.  But fear not, ITS is very friendly and open to exploration once you learn the basics.
 
 When you boot ITS, you will interact with the *system console* which would typically be a hardcopy teletype.  This teletype has a special status, being the way to control the system before ITS starts, when ITS has stopped, and for debugging the system.  There are many other displays and CRT terminals available: the Type 340 vector display, Datapoint 3300 terminals, Imlac vector terminals, VT52, and the native ITS raster display called the Knight TV.
 
