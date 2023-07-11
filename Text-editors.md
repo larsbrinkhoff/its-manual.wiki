@@ -8,14 +8,17 @@ The easiest way to make a new text file, is to use the DDT <kbd>:CREATE</kbd> co
 
 TECO is based on a page-at-a-time model.  This stems from its early days as a paper tape editor: the user would load ("yank") one page of text from the paper tape reader, make necessary edits, and write the finished page on the paper tape punch.  True to its roots, there is no way to back up a page.  For the same reason, TECO have a separate idea about where the input is from, and where the output is going; the user has to explicitly specify both.
 
+TECO commands are entered into a separate buffer and are only executed when double altmode is typed.  Accomplished users can build up a long string of commands to be executed together.
+
 A typical session will look like this:
 1. Start TECO: <kbd>TECO^K</kbd> or <kbd>:TECO</kbd>
-2. Specify input and output files.
-   - <kbd>ER</kbd>*file*<kbd>$</kbd>
-   - <kbd>...</kbd>
-3. Load a page: <kbd>Y</kbd>, edit, punch with <kbd>P</kbd>.
-4. Go back to step 3 as long as more pages need editing.
-5. Close the output file with <kbd>EE</kbd>*file*<kbd>$</kbd> and exit TECO.
+2. Specify input and output.
+   - <kbd>ER</kbd>*file*<kbd>$</kbd> opens *file* for input.
+   - <kbd>EW</kbd> prepares for writing output to a temporary file called `_TECO_ OUTPUT`.
+3. Load the first page with <kbd>Y</kbd> or the entire file with <kbd>@Y</kbd>.
+4. Edit the page, and advance to the next page with <kbd>P</kbd>.
+5. Go back to step 4 as long as more pages need editing.
+6. Close the output file with <kbd>EE</kbd>*file*<kbd>$</kbd> and exit TECO.
 
 ### ^R Mode
 
