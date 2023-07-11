@@ -8,6 +8,8 @@ Some important HACTRN commands are:
 
 | DDT command | Colon command | Meaning
 | --- | --- | ---
+| *foo*<kbd>$U</kbd> | <kbd>:LOGIN</kbd> *foo* | Log in as user *foo*.
+| <kbd>$$U</kbd> | <kbd>:LOGOUT</kbd> | Log out.
 | | <kbd>:HELP</kbd> | Brief help.
 | | <kbd>:?</kbd> | List all colon commands.
 | <kbd>^F</kbd> | <kbd>:LISTF</kbd> | List files in current directory.
