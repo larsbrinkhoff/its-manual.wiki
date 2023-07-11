@@ -15,4 +15,8 @@ A typical session will look like this:
 4. Go back to step 3 as long as more pages need editing.
 5. Finish output and exit TECO.
 
+### ^R Mode
+
+If you type <kbd>^R</kbd> to TECO, you enter the real-time editing mode.  This is an in-between traditional TECO and EMACS.  Normal characters will be inserted and displayed immediately.  The cursor movements are the same as in EMACS: <kbd>^F</kbd>, <kbd>^B</kbd>, <kbd>^N</kbd>, and <kbd>^P</kbd> move forward, back, previous, and next.  And deleting with <kbd>^D</kbd>, <kbd>Delete</kbd>, and <kbd>^K</kdb> do familiar things.  You need to exit ^R Mode with <kbd>Altmode</kbd> to do things than plain editing.
+
 ### EMACS
