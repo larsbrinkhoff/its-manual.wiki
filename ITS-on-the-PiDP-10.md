@@ -8,7 +8,7 @@ The PDP-10 is also surrounded by many more or less autonomous computers.  The PD
 
 ### Booting ITS
 
-To start ITS, the computer is bootstrapped from a paper tape which starts the DSKDMP program.  This program knows how to transfer programs between memory and files in the ITS file system.  The default directory is called `.` which is where ITS stores all important files related to booting the system.  DSKDMP and many other programs in ITS uses commands involving typing the Escape key, which echoes as `$`.  For example, to list files, type `F$`.
+To start ITS, the computer is bootstrapped from a paper tape which starts the DSKDMP program.  This program knows how to transfer programs between memory and files in the ITS file system.  The default directory is called `.` which is where ITS stores all important files related to booting the system.  DSKDMP and many other programs in ITS uses commands involving typing the Escape key (called *Altmode*), which echoes as `$` or `◊`.  For example, to list files, type `F$`.
 
 ITS files have two names.  If you only enter one name, DSKDMP will use it as the *second* file name and default the first file name to `@`.  Thus many boot files have `@` as their first file name.  ITS itself is the file `@ ITS`.  To load and start a program just type its name and finish with Enter.  Thus, to start ITS, just type `ITS`.  Another way would be to type `L$ITS` to load the program, and then `G$` to start it.
 
