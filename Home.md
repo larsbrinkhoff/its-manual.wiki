@@ -4,6 +4,7 @@
 - [[ITS on the PiDP-10]] (generic tutorial + PiDP-10 specifics)
   - [[The ITS file system]]
   - [[HACTRN basics]]
+  - [[Getting help and finding information]]
   - [[ITS operator's console]]
 - [[ITS Survival Guide]], basic DDT commands.
 - [[TECO basics]].
