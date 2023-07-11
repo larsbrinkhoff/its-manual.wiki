@@ -33,3 +33,7 @@ When you are done, type `$$U` to log out.
 It's best to shut down ITS properly to let it do house keeping like writing out pending data to the file system.  This is done with a program called LOCK.  Type `LOCK^K` to start it and get a `_` prompt.  Type `5DOWN` to have it shut down ITS in five minutes.  Do **not** type Enter right away.  LOCK will now ask for confirmation, so answer `Y`.  Now you will be asked for a message to announce the shutdown.  Type something, or nothing, and then `^C`.
 
 Now you will be back at the LOCK `_` prompt from which you can exit by typing `Q`.  Log out (`$$U`), and wait for the message `SHUTDOWN COMPLETE`.  You should now be talking to non-timesharing DDT.  Now you can power down the PDP-10, or go back to DSKDMP with `$U`.
+
+### HACTRN basics
+
+See [[HACTRN basics]].
