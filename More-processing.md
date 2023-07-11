@@ -1,0 +1,1 @@
+When program output fills the screen, generally ITS will pause and print `--More--` or `**MORE**` at the last line.  Typing space will resume the program.  Typing <kbd>Delete</kbd> will "flush" (e.g. remove) the putput.  Any other key will also flush, but provide that key as input.
