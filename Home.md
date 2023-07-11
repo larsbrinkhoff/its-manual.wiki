@@ -2,6 +2,8 @@
 - "[[ITS for Lusers]]" cover page mockup
 - [[Major attractions]] that draw people to ITS
 - [[ITS on the PiDP-10]]
+  - [[HACTRN basics]]
+  - [[ITS operator's console]]
 - [[ITS Survival Guide]], basic DDT commands.
 - [[TECO basics]].
 - [[Adding a new ITS user]]
@@ -26,7 +28,6 @@
 - [[The CLU programming language|CLU]]
 - [[The Logo programming language]], as hosted by ITS
   - [[Minsky's 2500 machine|2500]]
-- [[ITS operator's console]]
 - [[Assembler programming with MIDAS]]
 - [[Muddle]]
 - [[Programming the PDP-6]]
