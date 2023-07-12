@@ -1,0 +1,26 @@
+The DUMP program can back up and restore files, as well as the entire file system.  The data is transferred to a virtual tape image on the Raspberry Pi.
+
+First, the tape image must be mounted:
+1. Type <kbd>Control-\\</kbd> to the SIMH emulator console.
+2. At the `sim>` prompt, type <kbd>ATTACH MTA0</kbd> *file*
+3. Next type <kbd>CONTINUE</kbd> to resume the emulator.  ITS may notice that the clock has been stopped for a while; if so it will print `ITS revived` or similar.
+
+When you start DUMP, it will announce itself and prompt for input with `_`.  These are some interesting commands:
+- DUMP, for backing up disk files to tape.
+- LOAD, for restoring files from tape to disk.
+- LIST, for listing the contents of a tape.
+- REWIND, for rewinding the tape to the start.
+- ICHECK, to check an incremental backup and update backup status on disk files.
+- QUIT, exit DUMP.
+
+DUMP will accept additional arguments:
+- `I` or `INCREM` for incremental dump, i.e. only write files which haven't been backed up before.
+- `F` or `FULL` for full dump, i.e. back up the entire file system.
+- `LINKS` to back up links.
+- `LIST` to list files being processed.
+
+If a file listing is requested, DUMP will ask `LIST DEV =` for where to write the listing.  Type a device name or just <kbd>Enter</kbd> for the TTY.
+
+If neither of incremental of full dump is specified, DUMP will back up individual files.  Enter the name of each file in response to the `FILE=` prompt, ending with a blank line.
+
+When asked about `TAPE NO=`, enter a unique tape number, or use 0.  Tape numbers are used to identify backup tapes in the tape database, which resides in the `SYSENG; MACRO TAPES` file and the `.TAPE` directories.
