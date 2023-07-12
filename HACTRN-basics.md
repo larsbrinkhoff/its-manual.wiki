@@ -15,7 +15,7 @@ Some important HACTRN commands are:
 | | <kbd>:HELP</kbd> | Brief help.
 | | <kbd>:?</kbd> | List all colon commands.
 | <kbd>^F</kbd> | <kbd>:LISTF</kbd> | List files in current directory.
-| *foo*<kbd>^F</kbd> | <kbd>:LISTF</kbd> *foo* | List files in the *foo* directory.
+| *foo*<kbd>^F</kbd> | <kbd>:LISTF</kbd> *foo* | List files in *foo*, which may be a device or directory.
 | *foo*<kbd>$$^S</kbd> | <kbd>:CWD</kbd> *foo* | Change current directory to *foo*.
 | <kbd>^R<kbd>*foo* | <kbd>:TYPE</kbd> *foo* | Print the file *foo* on the display.
 | *foo*<kbd>^K</kbd> | <kbd>:</kbd>*foo* | Start program named *foo*.
