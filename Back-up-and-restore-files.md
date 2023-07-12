@@ -33,3 +33,7 @@ The `LOAD` command also accepts modifier arguments:
 The `LOAD` command will always ask `FILE=`.  Type file names to restore, or use wild cards `*; * *` for all files.
 
 Refer to the file `.INFO.; DUMP INFO` for the full documentation.
+
+On the Raspberry Pi side, tape image files can be read or written with the `itstar` command.  Files can be extracted with `itstar xf file`.  The ITS file names will be transformed to something acceptable to Unix.  For example, `FOO; BAR BAZ` will become `foo/bar.baz`.
+
+To create a tape image, use the command `itstar cf files...`.  Files can be either individual files, or directories.  All files must be in a directory, with the same file name transformation as for extraction.
