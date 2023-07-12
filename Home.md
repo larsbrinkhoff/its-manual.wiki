@@ -7,6 +7,7 @@
   - [[HACTRN basics]]
   - [[Getting help and finding information]]
   - [[Text editors]]
+  - [[Back up and restore files]]
   - [[ITS operator's console]]
 - [[ITS Survival Guide]], basic DDT commands.
 - [[TECO basics]].
