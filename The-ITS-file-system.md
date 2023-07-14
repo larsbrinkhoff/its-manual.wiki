@@ -10,4 +10,5 @@ Some important system directories are:
 - `SYSENG` — System "English", i.e. source code, for `SYS`.
 - `SYSTEM` — Source code for ITS itself.
 - `CHANNA` — System demons.
+- `DRAGON` — Puff the magic dragon, stores accounting information and other bookkeeping.
 - `DEVICE` — Programs for user-space device drivers, and network daemons.
