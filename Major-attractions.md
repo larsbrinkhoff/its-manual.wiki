@@ -27,7 +27,7 @@ Steele's book *Hacker's Dictionary*.  The book comes from the
 
 **Logo** &mdash; educational programming language began at BBN but
 greatly enhanced at MIT.  ITS hosts many versions for the PDP-10,
-PDP-11, Apple II, etc.  A **Small ITS** timesharing system was written
+PDP-11, Maclisp, Apple II, etc.  A **Small ITS** timesharing system was written
 to run Logo on a PDP-11/45.  Marvin Minsky designed the **2500**, a
 dual text and vector display minicomputer for running Logo.
 
