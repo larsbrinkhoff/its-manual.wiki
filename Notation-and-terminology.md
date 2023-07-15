@@ -1,5 +1,6 @@
 - User input <kbd>looks like this</kbd>.
 - Program output, file names, etc `looks like this`.
-- *Altmode* means ASCII ESC, octal code 33.
+- *Altmode* means ASCII ESC, octal code 33.  On screen it's printed as `$` or `◊`.
+- Control characters are printed like `^Z` or `↑X`.
 - Octal is often the default number base.
 - *Job* is a running program.
