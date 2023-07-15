@@ -13,7 +13,7 @@
   - [[Games]]
   - [[Programming]]
   - [[Back up and restore files]]
-  - [[ITS operator's console]]
+  - [[System administration and maintenance]]
 - [[ITS Survival Guide]], basic DDT commands.
 - [[TECO basics]].
 - [[Adding a new ITS user]]
