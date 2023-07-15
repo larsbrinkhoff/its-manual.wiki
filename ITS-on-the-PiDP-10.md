@@ -7,6 +7,7 @@
 - [[Terminal handling]]
 - [[HACTRN basics]]
 - [[Getting help and finding information]]
+- [[Overview of hardware supported in an ITS system|Hardware overview]]
 - [[Text editors]]
 - [[Games]]
 - [[Networking]]
