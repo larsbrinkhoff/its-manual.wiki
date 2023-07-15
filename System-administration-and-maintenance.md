@@ -1,1 +1,9 @@
+- PEEK
+- LOCK
+- PDSET
+- STUFF
+- NTS DDT
+- DSKDMP
+- SALV
 - [[ITS operator's console]]
+- [[Assembling a new ITS]]
