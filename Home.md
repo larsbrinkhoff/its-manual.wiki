@@ -2,6 +2,7 @@
 - "[[ITS for Lusers]]" cover page mockup
 - [[Major attractions]] that draw people to ITS
 - [[ITS on the PiDP-10]] (generic tutorial + PiDP-10 specifics)
+  - [[Starting and Stopping ITS]]
   - [[The ITS file system]]
   - [[Terminal handling]]
   - [[HACTRN basics]]
