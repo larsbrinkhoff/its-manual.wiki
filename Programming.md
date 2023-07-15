@@ -1,11 +1,27 @@
 To do: flesh out this.
 
 - Assembly
+  - MIDAS
+  - MACRO10
+  - FAIL
+  - PALX
+  - Imlac
+  - 2500
 - C
 - CLU
 - Fortran
 - Lisp
+  - Maclisp
+  - PDP-6 LISP
+  - PDP-11 Lisp
 - Logo
+  - BBN Logo
+  - CLOGO
+  - PDP-11 Logo
+  - SITS Logo
+  - Lisp Logo
+  - Apple II Logo
 - Muddle
 - SAIL
 - TECO
+  - EMACS
