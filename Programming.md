@@ -15,6 +15,7 @@ To do: flesh out this.
 - Lisp
   - [[Maclisp]]
   - [[PDP-6 LISP]]
+  - Scheme
   - PDP-11 Lisp
 - [[Logo|The Logo programming language]]
   - BBN Logo
