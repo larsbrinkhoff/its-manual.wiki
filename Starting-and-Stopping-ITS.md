@@ -16,7 +16,7 @@ To get ITS' attention on a free terminal, type <kbd>^Z</kbd> (Control + Z) on a 
 
 ...but you should really tell the system who you are with the login command.  Type a short name and then <kbd>$U</kbd> to log in.  If you haven't previously registered a user name, ITS will complain about a missing directory, but you can still use the system.
 
-To create a directory for yourself, type <kbd>^R</kbd>, your name followed by <kbd>; ..NEW. (UDIR)</kbd> and then <kbd>Enter</kbd>.  This is the DDT command for reading a file with a magic name which is how you create a new directory.
+To create a directory for yourself, type <kbd>^R name; ..NEW. (UDIR)</kbd> and then <kbd>Enter</kbd>.  This is the DDT command for reading a file with a magic name which is how you create a new directory.
 
 When you are done, type <kbd>$$U</kbd> to log out.
 
