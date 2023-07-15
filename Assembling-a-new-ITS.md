@@ -4,11 +4,11 @@ Note: <code><kbd>$</kbd></code> means typing the Altmode or Escape key. `XX` ref
 
 ## Step 0. Preliminaries
 Here are manuals for all programs mentioned below:
-   - [MIDAS](info/midas.26)
-   - [SALV](kshack/nsalv.order)
-   - [DSKDMP](sysdoc/dskdmp.order)
-   - [DDT](_info_/ddtord.1462)
-   - [LOCK](_info_/lock.order)
+   - INFO; MIDAS >
+   - KSHACK; NSALV ORDER
+   - SYSDOS; DSKDMP ORDER
+   - .INFO.; DDT ORDER
+   - .INFO.; LOCK ORDER
 
 ## Step 1. Machine configuration
 First examine `SYSTEM; CONFIG >` for changes you want to make.  Look for the text `IFE MCOND XX,[` to find the section for the machine named `XX`. There are already preconfigured machines for several simulators.
