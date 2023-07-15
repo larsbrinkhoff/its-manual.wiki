@@ -10,6 +10,8 @@
   - [[HACTRN basics]]
   - [[Getting help and finding information]]
   - [[Text editors]]
+  - [[Games]]
+  - [[Programming]]
   - [[Back up and restore files]]
   - [[ITS operator's console]]
 - [[ITS Survival Guide]], basic DDT commands.
