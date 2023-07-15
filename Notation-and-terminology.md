@@ -1,6 +1,7 @@
 - User input <kbd>looks like this</kbd>.
 - Program output, file names, etc `looks like this`.
+- Octal is often the default number base.
 - *Altmode* means ASCII ESC, octal code 33.  On screen it's printed as `$` or `◊`.
 - Control characters are printed like `^X` or `↑X`.
-- Octal is often the default number base.
+- On old terminals, `^` and `_` look like `↑` and `←`.  This is due to the 1963 version of ASCII.
 - *Job* is a running program.
