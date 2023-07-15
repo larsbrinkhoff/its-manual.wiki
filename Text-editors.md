@@ -40,3 +40,18 @@ Basic editing commands:
 If you type <kbd>^R</kbd> to TECO, you enter the real-time editing mode.  This is an in-between traditional TECO and EMACS.  Normal characters will be inserted and displayed immediately.  The cursor movements are the same as in EMACS: <kbd>^F</kbd>, <kbd>^B</kbd>, <kbd>^N</kbd>, and <kbd>^P</kbd> move forward, back, previous, and next; <kbd>^A</kbd> and <kbd>^E</kbd> goes to the start and end of line.  And deleting with <kbd>^D</kbd>, <kbd>Delete</kbd>, and <kbd>^K</kbd> do familiar things.  You need to exit ^R Mode with <kbd>Altmode</kbd> to do things other than plain editing.
 
 ### EMACS
+
+| Command | Function
+| --- | ---
+| <kbd>^X</kbd><kbd>^F</kbd> *file* <kbd>CR</kbd> | Load file
+| <kbd>^X</kbd><kbd>^S</kbd> *file* <kbd>CR</kbd> | Save file
+| <kbd>^X</kbd><kbd>^C</kbd> | Exit (but don't kill emacs)
+| <kbd>^F</kbd> | Move cursor right (forward)
+| <kbd>^B</kbd> | Move cursor left (backward)
+| <kbd>^A</kbd> | Beginning of line
+| <kbd>^E</kbd> | End of line
+| <kbd>^N</kbd> | Go to next line
+| <kbd>^P</kbd> | Go to previous line
+| <kbd>^D</kbd> | Delete character to the right
+| <kbd>DEL</kbd> | Delete character to the left
+| <kbd>^K</kbd> | Delete to end of line
