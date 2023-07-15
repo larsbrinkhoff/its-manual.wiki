@@ -38,6 +38,7 @@
 - [[The Logo programming language]], as hosted by ITS
   - [[Minsky's 2500 machine|2500]]
 - [[Assembler programming with MIDAS]]
+- [[Assemblig a new ITS]]
 - [[Muddle]]
 - [[Programming the PDP-6]]
   - [[Playing music]]
