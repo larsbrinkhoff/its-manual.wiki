@@ -1,30 +1,30 @@
 To do: flesh out this.
 
 - Assembly
-  - MIDAS
-  - Debugging with DDT
-  - PDP-6
+  - [[MIDAS|Assembler programming with MIDAS]]
+  - [[Debugging with DDT]]
+  - [[PDP-6|https://github.com/larsbrinkhoff/its-manual/wiki/Programming-the-PDP-6]]
   - MACRO10
   - FAIL
-  - PALX, 11SIM
-  - Imlac, IMTRAN
-  - 2500
+  - [[PALX, 11SIM|PDP-11 minicomputers]]
+  - [[Imlac, IMTRAN|Imlac computers]]
+  - [[2500]]
 - C
-- CLU
+- [[CLU]]
 - Fortran
 - Lisp
-  - Maclisp
-  - PDP-6 LISP
+  - [[Maclisp]]
+  - [[PDP-6 LISP]]
   - PDP-11 Lisp
-- Logo
+- [[Logo|The Logo programming language]]
   - BBN Logo
   - CLOGO
   - PDP-11 Logo
   - SITS Logo
   - Lisp Logo
   - Apple II Logo
-- Macsyma (CGOL)
-- Muddle
+- [[Macsyma (CGOL)|Macsyma]]
+- [[Muddle]]
 - SAIL
-- TECO
+- TECO programming
   - EMACS
