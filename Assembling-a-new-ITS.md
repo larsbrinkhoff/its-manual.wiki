@@ -48,12 +48,13 @@ If you are creating a new machine name, you will have to add it to the terminal 
 ## Step 2. Disk re-configuration (optional)
 If you changed the disk configuration, you should probably reassemble (N)SALV and DSKDMP too.
 
-   SALV is used on the KA10 to check the disks, and is merged with ITS later.  NSALV is the corresponding program for the KS10.  DSKDMP is used for booting the machine, reading a program from disk, and starting it.
+   SALV is used on the KA10 and KL10 to check the disks, and is merged with ITS later.  NSALV is the corresponding program for the KS10.  DSKDMP is used for booting the machine, reading a program from disk, and starting it.
 
    Look for `IFCE MCH,XX,[` in SALV or NSALV.  Update parameters appropriately.
 
    For DSKDMP, use one of the default configurations, or use ASK and enter values for all parameters.
    - On a KA10, use the HRIFLG switch to make a new DSKDMP paper tape to boot from.
+   - On a KL10, DSKDMP is not used.  A special version of NTS DDT is used instead.
    - On a KS10, use the BOOTSW switch to make a new DSKDMP boot block and save it as `.; BT BIN`.  Then write it to the front end file system:
      ```
      :KSFEDR
@@ -88,7 +89,7 @@ If you made a change to (N)SALV, you should update @ (N)SALV.  The latter is jus
    There are two options for doing this.  The normal way is to reboot and do it in DSKDMP.  The other way is to do it in timesharing DDT.
 
 ### DSKDMP method
-Use this unless you have a good reason not to.
+Use this on a KA10 or KS10 unless you have a good reason not to.
 
   1. Shut down ITS with LOCK.  Reboot into DSKDMP.  Use the new DSKDMP if you made one above.
   2. Load DDT: <code>L<kbd>$</kbd>DDT</code>
@@ -98,6 +99,13 @@ Use this unless you have a good reason not to.
   6. Write the result to disk: <code>D<kbd>$</kbd>NITS</code>  Again, it's prudent to invent a new file name here.  Use <code>F<kbd>$</kbd></code> for a file listing.
 
 If you forgot to specify `DSK0:` in Step 2, or the disk order has changed, you might get `FNF` (FileNotFound) and `PKNMTD` (PacKNotMounTeD) errors. You can mount (load) the other disk packs using the <code>L<kbd>$</kbd>n<kbd>$</kbd></code> command (with `n` the disk pack to load) and then retry.
+
+Use this on a KL10.
+
+  1. Shut down ITS with LOCK.  Reboot into NTS DDT.  Use the new DDT if you made one above.
+  2. Load ITS: <kbd>$L NITS BIN</kbd>
+  5. Merge in SALV.  <kbd>$$L SALV BIN</kbd>
+  6. Write the result to disk: <kbd>$Y NITS</kbd>  Again, it's prudent to invent a new file name here.  Use <kbd>^F</kbd> for a file listing.
 
 ### Timesharing DDT method.
 
