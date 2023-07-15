@@ -32,6 +32,9 @@ If you want to connect your machine to a network, this is also where you define 
    - TK10P, DPKPP, MTYP, terminal ports.
    - CH10P or T11CHP, the kind of Chaosnet interface.
 
+   KL10-specific options:
+   - To do...
+
    KS10-specific options:
    - RM03P, RM80P, RP06P, RP07P, the kind of disk drive.
    - DZ11P, terminal ports.
