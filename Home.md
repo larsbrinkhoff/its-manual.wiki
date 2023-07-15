@@ -28,7 +28,8 @@
   - [[Using the GT40]] as a Datapoint emulator or gaming machine
   - [[Small ITS|SITS]]
 - [[Imlac computers]]
-- [[IMEDIT basics]]
+  - [[Maze]]
+  - [[IMEDIT basics]]
 - [[Maclisp]]
   - [[Maclisp hello world]]
   - [[PDP-6 LISP]]
