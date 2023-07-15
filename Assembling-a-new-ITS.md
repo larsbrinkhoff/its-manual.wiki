@@ -6,7 +6,7 @@ Note: <code><kbd>$</kbd></code> means typing the Altmode or Escape key. `XX` ref
 Here are manuals for all programs mentioned below:
    - INFO; MIDAS >
    - KSHACK; NSALV ORDER
-   - SYSDOS; DSKDMP ORDER
+   - SYSDOC; DSKDMP ORDER
    - .INFO.; DDT ORDER
    - .INFO.; LOCK ORDER
 
