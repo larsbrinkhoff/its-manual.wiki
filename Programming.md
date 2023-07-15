@@ -2,10 +2,12 @@ To do: flesh out this.
 
 - Assembly
   - MIDAS
+  - Debugging with DDT
+  - PDP-6
   - MACRO10
   - FAIL
-  - PALX
-  - Imlac
+  - PALX, 11SIM
+  - Imlac, IMTRAN
   - 2500
 - C
 - CLU
