@@ -4,4 +4,5 @@
 - *Altmode* means ASCII ESC, octal code 33.  On screen it's printed as `$` or `◊`.
 - Control characters are printed like `^X` or `↑X`.
 - On old terminals, `^` and `_` look like `↑` and `←`.  This is due to the 1963 version of ASCII.
+- On a Knight TV keyboard, there is a <kbd>CALL</kbd> key which is used throughout in place of <kbd>^Z</kbd>.  On the emulator <kbd>F1</kbd> is used for CALL.
 - *Job* is a running program.
