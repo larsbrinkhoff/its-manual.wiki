@@ -21,6 +21,7 @@ To do: flesh out this.
   - SITS Logo
   - Lisp Logo
   - Apple II Logo
+- Macsyma (CGOL)
 - Muddle
 - SAIL
 - TECO
