@@ -6,7 +6,7 @@ The easiest way to make a new text file, is to use the DDT <kbd>:CREATE</kbd> co
 
 ### TECO
 
-TECO is based on a page-at-a-time model.  This stems from its early days as a paper tape editor: the user would load ("yank") one page of text from the paper tape reader, make necessary edits, and write the finished page on the paper tape punch.  True to its roots, there is no way to back up a page.  For the same reason, TECO have a separate idea about where the input is from, and where the output is going; the user has to explicitly specify both.
+TECO is based on a page-at-a-time model.  This stems from its early days as a paper tape editor: the user would load ("yank") one page of text from the paper tape reader, make necessary edits, and write the finished page on the paper tape punch.  True to its roots, there is no way to back up a page.  For the same reason, TECO has a separate idea about where the input is from, and where the output is going; the user has to explicitly specify both.
 
 TECO commands are entered into a separate buffer and are only executed when double altmode is typed.  Accomplished users can build up a long string of commands to be executed together.
 
