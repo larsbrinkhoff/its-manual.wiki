@@ -14,7 +14,7 @@ Clone the repository, install dependencies, and type `make EMULATOR=pdp10-ka`
 
 This starts an automated script which builds ITS and almost all programs from scratch.  It takes a very long time!
 
-### Other ways
+### The other ways
 
 Older ITS distributions:
 
