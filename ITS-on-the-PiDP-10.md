@@ -2,6 +2,7 @@
 
 - [[PiDP-10 intro]]
 - [[Notation and terminology]]
+- [[Getting ITS]]
 - [[Starting and Stopping ITS]]
 - [[The ITS file system]]
 - [[Terminal handling]]
