@@ -3,6 +3,7 @@
 - [[Major attractions]] that draw people to ITS
 - [[ITS on the PiDP-10]] (generic tutorial + PiDP-10 specifics)
   - [[PiDP-10 intro]]
+  - [[Getting ITS]]
   - [[Notation and terminology]]
   - [[Starting and Stopping ITS]]
   - [[The ITS file system]]
