@@ -2,4 +2,4 @@
 
 - GT40 version written by Richard C. Waters at the Robotics lab.
 
-- Knight TV version.
+- Knight TV version written by Gary J. Dudley.
