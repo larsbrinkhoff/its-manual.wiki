@@ -46,7 +46,7 @@
 - [[Muddle]]
 - [[Programming the PDP-6]]
   - [[Playing music]]
-- [[Games]]
+- [[Games, display hacks, etc|Games]]
   - [[Spacewar]]
   - [[MLIFE]]
   - Collosal Cave - [[Advent]]
