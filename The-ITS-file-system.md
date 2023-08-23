@@ -12,3 +12,11 @@ Some important system directories are:
 - `CHANNA` — System demons.
 - `DRAGON` — Puff the magic dragon, stores accounting information and other bookkeeping.
 - `DEVICE` — Programs for user-space device drivers, and network daemons.
+
+Some file name conventions:
+
+- "`TS` *SOMETHING*" is an ordinary executable program.  "TS" means timesharing; e.g. "TS LISP" is Lisp for running under timesharing.
+- "`@` *SOMETHING*" is a standalone program.  "@" is the default first filename for DSKDMP.  E.g. "@ LISP" is Lisp for running out of timesharing.
+- "*SOMETHING* `BIN`" is the binary output from the MIDAS assembler.
+- "*SOMETHING* `ORDER`" documents a list of commands for a program.
+- "`N"*SOMETHING*" is the "new something", and "`O`*SOMETHING" is an older version.
