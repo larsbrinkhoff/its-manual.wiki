@@ -19,4 +19,4 @@ Some file name conventions:
 - "`@` *SOMETHING*" is a standalone program.  "@" is the default first filename for DSKDMP.  E.g. "@ LISP" is Lisp for running out of timesharing.
 - "*SOMETHING* `BIN`" is the binary output from the MIDAS assembler.
 - "*SOMETHING* `ORDER`" documents a list of commands for a program.
-- "`N"*SOMETHING*" is the "new something", and "`O`*SOMETHING" is an older version.
+- "`N`*SOMETHING*" is the "new something", and "`O`*SOMETHING" is an older version.
