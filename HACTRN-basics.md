@@ -1,6 +1,6 @@
 HACTRN is the first program the user interacts with when having logged in.  It's another name for the debugger DDT, which is used to start and control programs, and to manipulate the file system.  It's similar to, but much more powerful than the non-timesharing DDT which is used to start and debug ITS itself.
 
-Many HACTRN commands come in two versions: a colon command and a DDT command.  Colon commands start with a colon, followed by a name.  DDT commands are control characters, or have an Altmode prefix, or both.  Colon commands may be easier to learn and remember in the beginning, but DDT commands have stronger fluidity in use and have the same user experience as TECO and EMACS.  Beginners are encouraged to use the DDT commands from the start.
+Many HACTRN commands come in two versions: a colon command and a DDT command.  Colon commands start with a colon, followed by a name.  DDT commands are control characters, or have an [[Altmode|Terminal handling]] prefix, or both.  Colon commands may be easier to learn and remember in the beginning, but DDT commands have stronger fluidity in use and have the same user experience as TECO and EMACS.  Beginners are encouraged to use the DDT commands from the start.
 
 A running programs is called a *job*.  DDT can manage up to eight jobs.  Each job may in turn have subjobs.  You can usually suspend the current job by typing <kbd>^Z</kbd>, but it will remain waiting in the background.
 
