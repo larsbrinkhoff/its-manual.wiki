@@ -22,4 +22,4 @@ Command: dump
 *:pdump ts hello
 ```
 
-<kbd>:pdump is the DDT command to write an executable file.  The `TS HELLO` file is now ready to run.
+<kbd>:pdump</kbd> is the DDT command to write an executable file.  The `TS HELLO` file is now ready to run.
