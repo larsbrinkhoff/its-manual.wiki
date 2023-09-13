@@ -4,8 +4,8 @@ To do: flesh out this.
   - [[MIDAS|Assembler programming with MIDAS]]
   - [[Debugging with DDT]]
   - [[PDP-6|https://github.com/larsbrinkhoff/its-manual/wiki/Programming-the-PDP-6]]
-  - MACRO10
-  - FAIL
+  - [[MACRO-10]]
+  - [[FAIL]]
   - [[PALX, 11SIM|PDP-11 minicomputers]]
   - [[Imlac, IMTRAN|Imlac computers]]
   - [[2500]]
