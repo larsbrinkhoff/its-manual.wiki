@@ -1,3 +1,14 @@
+### A note about emulators
+
+ITS runs on many PDP-10 emulators, and they have various names for the tape device.  KLH10 calls it `mta0`.  The SIMH based KA10 and KL10
+emulators also call it `mta0`, but the KS10 "pdp10" emulator calls it `tu0`, and the KS10 "pdp10-ks" emulator calls it `tua0`.  It's important to use the right device name.  The instructions below use the `mta0` name as appropriate for the KA10 emulator on the PiDP-10.
+
+### A note about file formats
+
+PDP-10 files store 36 bits per word.  Text files store five characters per word, plus one extra bit which may or may not be used.  This presents a problem when storing PDP-10 files as a sequence of 8-bit bytes, and this has been solved using many different encodings.  The `itstar` program expects files to use the "ITS evacuate" encoding, which makes text files look like normal Unix LF line ending files.  If files use some other format, it's important to convert them to or from ITS evacuate format for use with `itstar`.  This can be done with the `cat36` program in the `tools/dasm` directory.  For example, to convert from CR LF line endings, use `cat36 -Wascii -Xits`.
+
+### Back up and restore files
+
 The DUMP program can back up and restore files, as well as the entire file system.  The data is transferred to a virtual tape image on the Raspberry Pi.
 
 First, the tape image must be mounted:
