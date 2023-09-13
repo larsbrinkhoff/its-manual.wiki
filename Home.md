@@ -14,6 +14,7 @@
   - [[Games]]
   - [[Programming]]
   - [[Back up and restore files]]
+  - [[Transfer files to or from ITS]]
   - [[System administration and maintenance]]
 - [[ITS Survival Guide]], basic DDT commands.
 - [[TECO basics]].
