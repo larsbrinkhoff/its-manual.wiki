@@ -11,7 +11,7 @@ To do: flesh out this.
   - [[2500]]
 - C
 - [[CLU]]
-- Fortran
+- [[Fortran]]
 - Lisp
   - [[Maclisp]]
   - [[PDP-6 LISP]]
