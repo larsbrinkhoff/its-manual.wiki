@@ -1,0 +1,1 @@
+ITS has imported some DEC software.  To facilitate this, there is an emulator for TOPS-10 system calls called DECUUO.  This can be used to run TOPS-10 programs.  In order to assemble those programs, ITS has a copy of MACRO-10 that runs under DECUUO.  It can be run just like any other ITS program, with the name `MACRO`.
