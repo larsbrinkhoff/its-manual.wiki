@@ -55,3 +55,7 @@ If you type <kbd>^R</kbd> to TECO, you enter the real-time editing mode.  This i
 | <kbd>^D</kbd> | Delete character to the right
 | <kbd>DEL</kbd> | Delete character to the left
 | <kbd>^K</kbd> | Delete to end of line
+
+### IMEDIT
+
+IMEDIT is an editor using the [[Imlac computers]].  It loads the text file, one page at a time, into the Imlac memory for editing there.
