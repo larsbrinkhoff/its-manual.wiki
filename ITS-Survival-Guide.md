@@ -1,6 +1,8 @@
 Here's a summary of useful commands for ITS in comparison common UNIX commands.
 
-Everywhere <kbd>$</kbd> is written, it means typing Escape.
+Everywhere <kbd>$</kbd> is written, it means typing Escape.  On TV consoles and network SUPDUP sessions, it echoes as a lozenge: ◊.
+
+<kbd>^F</kbd> means <kbd>Control</kbd>+<kbd>F</kbd>.
 
 | UNIX | DDT command | Colon command
 | --- | --- | ---
