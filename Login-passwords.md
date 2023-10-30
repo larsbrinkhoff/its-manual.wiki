@@ -1,4 +1,4 @@
-#Introduction#
+# Introduction
 
 By default, ITS has no login security. That is, you can connect to an ITS instance and login with any username, without specifying a password.
 
@@ -10,7 +10,7 @@ _IMPORTANT_: It is best that you log into the system you wish to switch to using
 
 _IMPORTANT_: Before you begin this exercise, make sure you know the password for PANDA.  If you have just performed an ITS build from the github.com/pdp-10/its repository, the password will be "panda".  If you have changed this password, of course, or someone else has, you had better know what the new password is.  If you don't, see the section below on "Setting the PANDA password".
 
-#Creating an Account for Yourself Before Enabling PWORD#
+# Creating an Account for Yourself Before Enabling PWORD
 
 To create an account for yourself, invoke PWORD and use the `set` command.  You should invoke these commands:
 
@@ -119,7 +119,7 @@ Exit PANDA with the `done` command.
 
 And you will be returned to DDT.  PWORD will now have an enabled account in its database.  
 
-_Enabling PWORD_
+# Enabling PWORD
 
 To enable PWORD, execute the following two commands:
 
@@ -132,7 +132,7 @@ Now, all subsequent connections to your ITS will run PWORD to login.  Make sure 
 
 If all is successful, you can log out of your two sessions, and login again.
 
-_Account Registration_
+# Account Registration
 
 When new users attempt to connect to your ITS, and attempt a login with ":login <uname>" or <uname>$u, and <uname> doesn't have a registered account, the users will see a message like this:
 
@@ -312,7 +312,7 @@ Type `done` to save changes and exit PANDA.
 
 Using `DAY` will allow the account to login with no restrictions.  You can select other groups, but you should set up their restrictions first.  See the section on _Defining Group Restrictions_ for details.
 
-_Defining Group Restrictions_
+# Defining Group Restrictions
 
 In the above example, we used the `DAY` and `TURIST` groups.  In order to configure the restrictions for the various groups, use the `group` command within PANDA.  For example, invoking PANDA, issuing the command `group` and selecting the `grp.04` group would display:
 
