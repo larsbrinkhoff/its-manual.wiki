@@ -1,3 +1,5 @@
+#Introduction#
+
 By default, ITS has no login security. That is, you can connect to an ITS instance and login with any username, without specifying a password.
 
 If you wish to support explicit accounts, and logging in with a password, the PWORD program is available to be used as a replacement for DDT, as the top-level job loaded when a user connects to ITS.  The PANDA program is used to administrate accounts.  
@@ -8,7 +10,7 @@ _IMPORTANT_: It is best that you log into the system you wish to switch to using
 
 _IMPORTANT_: Before you begin this exercise, make sure you know the password for PANDA.  If you have just performed an ITS build from the github.com/pdp-10/its repository, the password will be "panda".  If you have changed this password, of course, or someone else has, you had better know what the new password is.  If you don't, see the section below on "Setting the PANDA password".
 
-_Creating an Account for Yourself Before Enabling PWORD_
+#Creating an Account for Yourself Before Enabling PWORD#
 
 To create an account for yourself, invoke PWORD and use the `set` command.  You should invoke these commands:
 
