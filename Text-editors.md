@@ -58,4 +58,4 @@ If you type <kbd>^R</kbd> to TECO, you enter the real-time editing mode.  This i
 
 ### IMEDIT
 
-IMEDIT is an editor using the [[Imlac computers]].  It loads the text file, one page at a time, into the Imlac memory for editing there.
+IMEDIT is an editor using the [[Imlac computers]].  It loads the text file, one page at a time, into the Imlac memory for editing there.  See [[IMEDIT basics]].
