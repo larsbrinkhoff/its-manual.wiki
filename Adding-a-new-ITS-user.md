@@ -4,6 +4,8 @@ To log in and assign a user name, type <kbd>:LOGIN NAME</kbd> or <kbd>NAME$U</kb
 
 If you don't have a home directory, DDT will complain.  This is harmless, but making your own directory is a good idea.  To do that, type <kbd>^R NAME; ..NEW. (UDIR)</kbd>.  DDT will say "no such file", but the directory will be created.  The NAME directory will now be yours by virtue of having the same name as the user name.  This need not be the case for all users though; see below.
 
+When ITS boots, and empty directories will be deleted. To keep your home directory from being deleted, make sure it has at least one file in it. You can use the :CREATE command to create a -READ- -ME- file (an ITS convention), but any file will do.
+
 Having your own home directory is good enough for almost everything you need, but to really make yourself an official ITS user you should register with the INQUIR user database.  To do this, type <kbd>:INQUIR</kbd> and answer all questions.  Finally end with the <kbd>DONE</kbd> command.
 
 When you log in, DDT will check the INQUIR database for the name of your home directory.  Using this facility, your home directory can have a name different from your user name.
