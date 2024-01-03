@@ -19,7 +19,10 @@ Maclisp and made available to researchers on the Arpanet.  Macsyma was
 so important a dedicated PDP-10 was purchased for it, not just once,
 but twice.
 
-**Emacs** &mdash; was developed on ITS as a set of **TECO** macros.
+**Emacs** &mdash; was developed on ITS as a set of TECO macros.
+**TECO** is a programmable text editor.  At a time when most editing was
+done a line at a time on a teletype, TECO supported real-time updates on
+a CRT display.
 
 **The Magic Switch** &mdash; a piece of hacker lore chronicled in Guy
 Steele's book *Hacker's Dictionary*.  The book comes from the
