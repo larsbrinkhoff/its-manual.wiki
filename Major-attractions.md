@@ -20,6 +20,9 @@ Maclisp and made available to researchers on the Arpanet.  Macsyma was
 so important a dedicated PDP-10 was purchased for it, not just once,
 but twice.
 
+**PCLsring** &mdash; a way to make system calls atomic even if they are
+interrupted in the middle.  One of the examples in the **Worse is Better** essay.
+
 **Emacs** &mdash; was developed on ITS as a set of TECO macros.
 **TECO** is a programmable text editor.  At a time when most editing was
 done a line at a time on a teletype, TECO supported real-time updates on
