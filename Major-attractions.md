@@ -4,7 +4,8 @@ Copied from https://github.com/PDP-10/its/blob/master/doc/attactions.md
 
 **Maclisp** &mdash; historical Lisp for ITS and Multics, and the base
 for a family of dialects that consolidated as the Common Lisp standard.
-It was used to bootstrap **Scheme**.
+It was used to bootstrap **Scheme**, described in one of the famous
+**Lambda the Ultimate** papers.
 
 **SHRDLU** &mdash; infamous natural language input and block stacking
 robot simulation, written in Maclisp.
