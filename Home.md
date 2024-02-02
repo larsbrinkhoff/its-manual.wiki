@@ -13,6 +13,7 @@
   - [[Text editors]]
   - [[Games]]
   - [[Programming]]
+  - [[Printing]]
   - [[Back up and restore files]]
   - [[Transfer files to or from ITS]]
   - [[System administration and maintenance]]
