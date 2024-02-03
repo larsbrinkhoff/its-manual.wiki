@@ -8,6 +8,8 @@ To start a print job, use the `:XGP` command, passing a file name on the command
 
 The XGP-11 will receive print data from XGPSPL and print it on paper.  The emulator generates PNG files for each page in the same directory it was started from.
 
+An active print job can be aborted by typing <kbd>^G</kbd> to XGPSPL.
+
 # Line printers
 
 # Gould printer
