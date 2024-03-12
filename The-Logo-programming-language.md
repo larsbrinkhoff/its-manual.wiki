@@ -10,7 +10,7 @@ ITS was host to a lot of Logo development.  There are many implementations avail
 
 PDP-11 Logo was the reference implementation.  It ran on a PDP-11/45 with special display hardware added.  There were older vector displays by Tom Knight, and newer raster displays by Ron Lebel (mostly same as the Knight TV hardware).
 
-At first PDP-11 Logo ran on the metal, but later a timesharing system was developed.  It was called SITS, or Small ITS.  The initial design was similar to ITS, but later development took inspiration from MIT's PDP-1X timesharing system.
+At first PDP-11 Logo ran on the metal, but later a timesharing system was developed.  It was called [[SITS]], or Small ITS.  The initial design was similar to ITS, but later development took inspiration from MIT's PDP-1X timesharing system.
 
 A minimal Little SITS emulator was used to run PDP-11 Logo on the General Turtle 3500 LSI-11 processor.
 
