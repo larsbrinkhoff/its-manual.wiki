@@ -25,7 +25,8 @@ Stopping ITS goes like this:
 - Type a message terminated by a <kbd>^C</kbd>.
 - Type <kbd>Q</kbd> to exit LOCK.
 - When all users are logged out, ITS will shut down immediately regardless of the grace period.
-- When "YOU ARE NOW IN DDT" is printed, it's safe to power off.
+- ITS will soon print `ITS NOT IN OPERATION`, but it will still take a while to synchronize the disks.
+- When `SHUTDOWN COMPLETE` is printed, it's safe to power off.
 - Optionally you can restart ITS from DDT, or go back to DSKDMP by typing <kbd>$U</kbd>.
 
 A transcript of starting ITS, logging in, and stopping.  It has been edited for brevity.
