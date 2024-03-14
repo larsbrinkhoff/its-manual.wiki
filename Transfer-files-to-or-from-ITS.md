@@ -2,6 +2,6 @@ There are some options for transferring files between the host computer running 
 
 * Magnetic tape, see "[[Back up and restore files]]".
 * TCP/IP [[FTP]].
-* Chaosnet [[CFTP]].
+* Chaosnet [[mlftp]], [[CFTP]].
 * Arpanet FTP.
 * [[Kermit]].
