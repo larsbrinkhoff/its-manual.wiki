@@ -1,6 +1,7 @@
 ITS can run on the following PDP-10 emulators:
 
 - SIMH KS10 "pdp10" - Plain KS10 with RP06 disk packs and Chaosnet.
+- SIMH V3 ("classic") "pdp10" - Bob Supnik's version of SIMH.  Plain KS10 with RP06 disk packs and Chaosnet.
 - SIMH KA10 "pdp10-ka" - KA10 processor with:
   - Type 340 vector display.
   - Slave PDP-6 processor.
