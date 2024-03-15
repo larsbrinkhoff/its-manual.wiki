@@ -62,12 +62,7 @@ They work out of the box
 
 
 # Chaosnet
-Chaosnet SUPDUP, TELNET and FTP (CHTN and CFTP), are available
-but this requires support and configuration
-in the emulator to actually use. For KLH10, see [above](#KLH10).
-
-Read more about Chaosnet at https://chaosnet.net.
-
+[[Chaosnet]] SUPDUP, TELNET, MLDEV, and FTP (CHTN and CFTP), are available.  Out of the box, the PiDP-10 sets up a local Chaos network.  The ITS host name is `its`.  There is a SUPDUP client called `supdup`.  There is a file transfer program called [[mlftp]].
 
 # Useful resources
 - [The ITS Wiki](https://its.victor.se/wiki/start)
