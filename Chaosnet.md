@@ -1,4 +1,4 @@
-Chaosnet was MIT's network technology, developed for the Lisp machine.  Initially ITS was the file server.
+Chaosnet was MIT's network technology, developed for the Lisp machine.  Initially ITS was the file server.  There's a [Computer History Wiki article](https://gunkies.org/wiki/Chaosnet) with some background information.
 
 Chaosnet offers some services that can be used with PDP-10 emulators:
 
