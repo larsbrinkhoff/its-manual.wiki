@@ -2,7 +2,7 @@
 
 To start ITS, the computer is bootstrapped from a paper tape which starts the DSKDMP program.  This program knows how to transfer programs between memory and files in the ITS file system.  The default directory is called `.` which is where ITS stores all important files related to booting the system.  DSKDMP and many other programs in ITS uses commands involving typing the Escape key (called *Altmode*), which echoes as `$` or `◊`.  For example, to list files, type <kbd>F$</kbd>.
 
-ITS files have two names.  If you only enter one name, DSKDMP will use it as the *second* file name and default the first file name to `@`.  Thus many boot files have `@` as their first file name.  ITS itself is the file `@ ITS`.  To load and start a program just type its name and finish with <kbd>Enter</kbd>.  Thus, to start ITS, just type `ITS`.  Another way would be to type <kbd>L$ITS</kbd> to load the program, and then <kbd>G$</kbd> to start it.
+ITS files have two names.  If you only enter one name, DSKDMP will use it as the *second* file name and default the first file name to `@`.  Thus many boot files have `@` as their first file name.  ITS itself is the file `@ ITS`.  To load and start a program just type its name and finish with <kbd>Enter</kbd>.  Thus, to start ITS, just type `ITS`, followed by <kbd>Enter</kbd>.  Another way would be to type <kbd>L$ITS</kbd> to load the program, and then <kbd>G$</kbd> to start it.
 
 When ITS has started, nothing happens at first.  This is because ITS includes a debugger, the non-timesharing DDT, and this is where ITS goes first.  You can exit immediately back to DSKDMP by typing <kbd>$U</kbd>, or you can examine the program, set breakpoints, etc.  But most likely you just want to start ITS, so type <kbd>$G</kbd>.
 
