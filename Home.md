@@ -33,6 +33,7 @@
   - [[Managing the TV‐11]]
   - [[Using the GT40]] as a Datapoint emulator or gaming machine
   - [[Small ITS|SITS]]
+    - [[SITS tutorial]]
 - [[Imlac computers]]
   - [[Maze]]
   - [[IMEDIT basics]]
