@@ -74,6 +74,18 @@ LSI
 SITS
 ```
 
+### Logo
+
+Logo can be started by typing `0; . SLOGO`.
+
+Useful commands in Logo include `CLEARSCREEN` to start turtle graphics, and `GOODBYE` to log out.  The 1974 [AI memo 313](https://github.com/pdp11/sits/blob/master/doc/AIM-313.pdf) documents a slightly older version.
+
+There are several different displays available:
+
+- To use a TV display, log in on a TV and type `CS`.
+- To use a vector display, log in on TTY 1 and type `CS`.
+- To use the 2500, log in on the 2500 TV display and type `GTLDIS`.
+
 ### Switches
 
 Some of the console data switches have functions:
