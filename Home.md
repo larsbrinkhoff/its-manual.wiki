@@ -31,6 +31,7 @@
   - [[Chaosnet]]
 - [[PDP-11 minicomputers]]
   - [[Managing the TV‐11]]
+  - [[Knight TV special keys]]
   - [[Using the GT40]] as a Datapoint emulator or gaming machine
   - [[Small ITS|SITS]]
     - [[SITS tutorial]]
