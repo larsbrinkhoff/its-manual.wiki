@@ -32,6 +32,7 @@
 - [[PDP-11 minicomputers]]
   - [[Managing the TV‐11]]
   - [[Knight TV special keys]]
+  - [[XGP-11 and the XGP printer|Printing#the-xgp-printer]]
   - [[Using the GT40]] as a Datapoint emulator or gaming machine
   - [[Small ITS|SITS]]
     - [[SITS tutorial]]
