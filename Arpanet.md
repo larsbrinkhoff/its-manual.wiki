@@ -1,4 +1,4 @@
-### Overview
+### Background
 
 Arpanet was an experimental computer network funded by the Information Processing Techniques Office at ARPA.  It began to operate in 1969 with four sites, and MIT joined early as site number six.
 
