@@ -25,12 +25,18 @@ SET IMP NCP
 ATTACH IMP 1234:localhost:4321
 ```
 
-The IMP emulator runs on the H316 emulator in SIMH.  It too must be configured properly.  The IMP hardware must be enabled, the IMP software must be loaded, and you must specify how to talk to the PDP-10 emulator.  There are four host ports, but for now only the first two works.  Moreover, the 1973 IMP software is using an older version of the IMP-host protocol, whereas ITS requires a newer version.  The H316 emulator has an option to transparently convert between the two.  E.g. to for IMP host port one to listen to port 4321 and talk to ITS at localhost 1234:
+The IMP emulator runs on the H316 emulator in SIMH.  It too must be configured properly.  The IMP hardware must be enabled, the IMP software must be loaded, and you must specify how to talk to the PDP-10 emulator.  There are four host ports, but for now only the first two works.  Moreover, the 1973 IMP software is using an older version of the IMP-host protocol, whereas ITS requires a newer version.  The H316 emulator has an option to transparently convert between the two.  E.g. for IMP number six to have host port one listen to port 4321 and talk to ITS at localhost 1234:
 ```
+DO impconfig.simh
+SET IMP NUM=6
+DO impcode.simh
+
 SET HI1 ENABLED
 SET HI1 CONVERT
 ATTACH HI1 4321:localhost:1234
 ```
+
+Please find impconfig.simh and impcode.simh elsewhere, for example under H316/tests in SIMH.
 
 To expand the network with more IMPs, you also run more instances of H316, set up their modem interfaces and point them to each other.
 
