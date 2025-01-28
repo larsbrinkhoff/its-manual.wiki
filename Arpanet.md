@@ -15,6 +15,8 @@ For remote login clients, use `UT`, `TELNET`, or `SUPDUP`.
 - TELNET is a newer implementation.
 - SUPDUP is a full-display remote session, primarily between ITS, WAITS, and Lispm systems.
 
+ITS generally uses octal for host numbers.
+
 ### How to set up the emulators
 
 The PDP-10 emulator must be configured to use either Arpanet or TCP/IP, and you must specify how to talk to an IMP emulator.  E.g., for the PDP-10 to listen to port 1234 and talk to an IMP at localhost port 4321:
