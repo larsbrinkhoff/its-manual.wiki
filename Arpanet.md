@@ -10,7 +10,7 @@ Arpanet was the forerunner of Internet, and TCP/IP was developed and tested ther
 
 ### How to use Arpanet on ITS
 
-Currently, ITS is built with both INETP and NCPP enabled.  So both TCP/IP and NCP should work.  However, the PDP-10 emulator IMP device is only able to deal with one type, and anyway, the 1973 software running on the IMP emulator certainly don't know how to do anything clever with TCP/IP coming from the host.
+Currently, ITS is built with both INETP and NCPP enabled.  So both TCP/IP and NCP should work.  However, the PDP-10 emulator IMP device is only able to deal with one type at a time, and anyway, the 1973 software running on the IMP emulator certainly doesn't know how to do anything clever with TCP/IP coming from the host.  So for now, you must choose between one or the other.
 
 To connect to a remote host, it must be in a host table, or you must know it's host number.  Some programs have a built-in host table, with data coming from the file SYSENG;HOSTS TXT.  Others dynamically load the data from SYSHST;H3TEXT.  Currently, ITS is host 176 in octal, or 126 in decimal.  You can verify this from DDT.  Either non-timesharing DDT before you type <kbd>$G</kbd> to start ITS: type <kbd>IMPUS=</kbd> to see the octal host number, or from timesharing DDT: type <kbd>SYS$J</kbd> to see the ITS core image, and then <kbd>IMPUS=</kbd>.
 
@@ -28,6 +28,8 @@ ITS generally uses octal for host numbers.
 The ITS start script accepts `arpanet` for starting an IMP emulator and the local NCP.  This is all that's needed to set up the IMP network, configure the PDP-10 emulator, and enable ARPA networking on your local computer.
 
 The local NCP has an API for applications to talk to ARPANET.  The entry point is a Unix domain socket.  This appears as a file called `ncp076` in the ITS git directory.  This file must be known to applications through the `NCP` environment variable, so type <kbd>export NCP=$PWD/ncp076</kbd>.
+
+The directory `tools/ncp/apps` has applications that implement some ARPANET protocols: telnet, finger, echo, discard, etc.  They all need to access the socket specified by the `NCP` environment variable.
 
 ### How to set up the emulators
 
