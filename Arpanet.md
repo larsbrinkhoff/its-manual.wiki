@@ -4,11 +4,15 @@ Arpanet was an experimental computer network funded by the Information Processin
 
 The ARPA network is made up of routers called IMPs - Interface Message Processors.  A computer on the network is called a host, and is connected to an IMP.  The IMPs take scare of passing network traffic between each other and the hosts.  Traffic between IMPs were provided by Bell 303C wideband modems providing synchronous 50,000 bits/s circuits.  The IMPs are running a 1973 version of the network software.  It can only handle 63 IMPs, and each IMP can have a maximum of four hosts attached.  MIT had several IMPs, the first of which was number 6.  The four hosts were Multics and three PDP-10s running ITS: Dynamic Modeling, the AI lab, and Mathlab.  The host number is on top of the IMP number, so the addresses were 006, 106, 206, and 306, or in decimal 6, 70, 134, and 198.  Arpanet documentation often uses the decimal numbers.
 
-The interface between a host and an IMP is specified by BBN Report 1822.  It specifies how hosts and IMPs exchange "messages".  Messages are further spit into "packets" which are sent into the IMP network and reassembled into the original message for the destination host.  At this level, messages are only between hosts - corresponding to the IP level.  On top of this, there's the Arpanet Host/Host protocol, which specifies how to talk between specific processes on two hosts.  The term "NCP" initially stood for Network Control Program - the software running on an Arpanet host, but NCP has come to mean Network Control Protocol.  In this sense NCP means the Host/Host protocol and perhaps 1822 too.
+The interface between a host and an IMP is specified by BBN Report 1822.  It specifies how hosts and IMPs exchange "messages".  Messages are further spit into "packets" which are sent into the IMP network and reassembled into the original message for the destination host.  At this level, messages are only between hosts - corresponding to the IP level.  On top of this, there's the Arpanet Host/Host protocol, which specifies how to talk between specific processes on two hosts.  The term "NCP" initially stood for Network Control Program - the software running on an Arpanet host.  Later NCP has come to mean Network Control Protocol.  In this sense NCP means the Host/Host protocol and perhaps the 1822 protocol too.
 
 Arpanet was the forerunner of Internet, and TCP/IP was developed and tested there.  Many of the now-popular application level protocols existed already on the Arpanet, and worked the same way.  There is one difference: where a TCP connection is bidirectional and the endpoints are called "ports", an Arpanet connection is unidirectional and between "sockets".  Applications use two connections, where the sending socket must have an odd number, and the receiving socket an even number.  Thus all server socket numbers are always odd.
 
 ### How to use Arpanet on ITS
+
+Currently, ITS is built with both INETP and NCPP enabled.  So both TCP/IP and NCP should work.  However, the PDP-10 emulator IMP device is only able to deal with one type, and anyway, the 1973 software running on the IMP emulator certainly don't know how to do anything clever with TCP/IP coming from the host.
+
+To connect to a remote host, it must be in a host table, or you must know it's host number.  Some programs have a built-in host table, with data coming from the file SYSENG;HOSTS TXT.  Others dynamically load the data from SYSHST;H3TEXT.  Currently, ITS is host 176 in octal, or 126 in decimal.  You can verify this from DDT.  Either non-timesharing DDT before you type <kbd>$G</kbd> to start ITS: type <kbd>IMPUS=</kbd> to see the octal host number, or from timesharing DDT: type <kbd>SYS$J</kbd> to see the ITS core image, and then <kbd>IMPUS=</kbd>.
 
 ITS has servers and clients for most of the usual protocols: telnet, ftp, finger, email.
 
@@ -18,6 +22,12 @@ For remote login clients, use `UT`, `TELNET`, or `SUPDUP`.
 - SUPDUP is a full-display remote session, primarily between ITS, WAITS, and Lispm systems.
 
 ITS generally uses octal for host numbers.
+
+### How to use Arpanet from your computer
+
+The ITS start script accepts `arpanet` for starting an IMP emulator and the local NCP.  This is all that's needed to set up the IMP network, configure the PDP-10 emulator, and enable ARPA networking on your local computer.
+
+The local NCP has an API for applications to talk to ARPANET.  The entry point is a Unix domain socket.  This appears as a file called `ncp076` in the ITS git directory.  This file must be known to applications through the `NCP` environment variable, so type <kbd>export NCP=$PWD/ncp076</kbd>.
 
 ### How to set up the emulators
 
@@ -42,7 +52,7 @@ Please find impconfig.simh and impcode.simh elsewhere, for example under H316/te
 
 To expand the network with more IMPs, you also run more instances of H316, set up their modem interfaces and point them to each other.
 
-Finally, there is also an NCP - Network Control Program - that runs locally.  This program acts as an Arpanet host, provides services to applications, and knows how to talk the Arpanet protocol.  There are clients and servers for telnet and finger.
+Finally, there is also an NCP that runs locally.  This program acts as an Arpanet host, provides services to applications, and knows how to talk the Arpanet protocols.  There are clients and servers for telnet and finger.
 
 The `ncpd` program talks to an IMP the same way another host does.  E.g. for NCP to listen to port 5678 and talk to an IMP at localhost port 8765:
 ```
