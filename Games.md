@@ -16,4 +16,4 @@ Classic text adventure game set in a fantasy underground empire.  Type <kbd>ZORK
 
 First person shooter in a 3D maze.  Run it with <kbd>:GAMES;MAZE C</kbd>.
 
-There is also a version written in Logo for the SITS timesharing system.
+There is also a version written in [[Logo|The Logo programming language]] for the [[SITS]] timesharing system.
